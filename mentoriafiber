@@ -1,0 +1,35 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Informativa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+</head>
+<body style="font-family: Arial, sans-serif; max-width: 700px; margin: auto; padding: 20px;">
+
+  <h1>Informações importantes</h1>
+
+  <p>
+    Esta página tem o objetivo de apresentar informações sobre um produto digital
+    disponível na plataforma oficial do produtor.
+  </p>
+
+  <p>
+    Ao acessar a página oficial, você poderá ver detalhes completos, valores,
+    condições e se o conteúdo é adequado para você.
+  </p>
+
+  <p><strong>Aviso:</strong> Esta página não possui vínculo com Google, Facebook ou GitHub.</p>
+
+  <p>
+    <a href="https://kiwify.app/2J5ayCx?afid=oyugkZfX"
+       target="_blank"
+       rel="noopener noreferrer">
+       👉 Acessar a página oficial
+    </a>
+  </p>
+
+</body>
+</html>
